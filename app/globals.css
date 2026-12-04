@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+/*
+  שפת העיצוב של האתר - ריקה בכוונה. הצוות מחליט על הצבעים והפונט.
+  כשבוחרים כיוון, Claude מגדיר כאן את הצבעים כמשתנים, כדי שאפשר יהיה
+  להחליף את כל המראה בשינוי של כמה שורות.
+*/
+:root {
+  --background: #ffffff;
+  --foreground: #111111;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: system-ui, sans-serif;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
